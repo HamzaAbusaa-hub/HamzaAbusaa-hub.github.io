@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hamza Abusaa</title>
-<meta name="claude:search" content="A one-page developer portfolio for a computer engineering student who builds .NET backend services. Visitors pick endpoints in an API-style console to read the profile, then scroll through a featured hotel management Web API project, skills, education, activities and contact links. Ice-blue and deep ink design with a hot pink accent; a personal homepage or resume website.">
-<meta name="description" content="Hamza Abusaa, final-year Computer Engineering student at JUST. Backend services with C#, ASP.NET Core, Entity Framework Core and SQL Server, plus full-stack training in ASP.NET Core and Angular.">
+<meta name="claude:search" content="A one-page developer portfolio for a computer engineering student who builds .NET backend services. Visitors pick endpoints in an API-style console to read the profile, then scroll through two featured projects (a Flutter Android app built by a student team and a hotel management Web API), skills, education, activities and contact links. Ice-blue and deep ink design with a hot pink accent; a personal homepage or resume website.">
+<meta name="description" content="Hamza Abusaa, final-year Computer Engineering student at JUST. Backend services with C#, ASP.NET Core, Entity Framework Core and SQL Server, plus a team-built Flutter and Supabase Android app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -47,7 +47,7 @@ a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--pink);text
   <div class="wrap">
     <a class="name" href="#home">Hamza Abusaa</a>
     <nav aria-label="Sections">
-      <a href="#project">Project</a>
+      <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
       <a href="#activities">Activities</a>
@@ -90,10 +90,10 @@ a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--pink);text
     <div>
       <h1>Hamza Abusaa</h1>
       <p class="role">Computer Engineering student who builds backend services in C# and ASP.NET Core.</p>
-      <p>I'm in my final year at Jordan University of Science and Technology (JUST). I build REST APIs with ASP.NET Core, Entity Framework Core and SQL Server, and I finished a 100-hour full-stack program in ASP.NET Core and Angular.</p>
+      <p>I'm in my final year at Jordan University of Science and Technology (JUST). I build REST APIs with ASP.NET Core, Entity Framework Core and SQL Server, and I recently led a team of five building Snapmap, an Android app in Flutter and Supabase.</p>
       <p class="avail">Looking for a software engineering internship for my university field training: 12+ weeks from February 2027. Based in Amman, open to on-site, hybrid or remote.</p>
       <div class="acts">
-        <a class="btn hot" href="#project">See my main project</a>
+        <a class="btn hot" href="#projects">See my projects</a>
         <a class="btn" href="#contact">Contact me</a>
       </div>
     </div>
@@ -146,10 +146,44 @@ a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--pink);text
 .did h3{font-size:20px;margin-bottom:8px}
 .did p{margin:0;color:var(--soft)}
 .proj .foot{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
-@media(max-width:1000px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}.flow li:nth-child(3)::after{display:none}}
-@media(max-width:760px){.did{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.flow{grid-template-columns:minmax(0,1fr);gap:18px;justify-items:start}.flow li:not(:last-child)::after,.flow li:nth-child(3)::after{display:block;top:auto;right:auto;bottom:-16px;left:22px;width:2px;height:14px}}
+.proj + .proj{border-top:1.5px solid var(--line)}
+.flow.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1000px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}.flow li:nth-child(3)::after{display:none}.flow.four{grid-template-columns:repeat(2,minmax(0,1fr))}.flow.four li:nth-child(3)::after{display:block}.flow.four li:nth-child(2)::after{display:none}}
+@media(max-width:760px){.did{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.flow{grid-template-columns:minmax(0,1fr);gap:18px;justify-items:start}.flow li:not(:last-child)::after,.flow li:nth-child(3)::after{display:block;top:auto;right:auto;bottom:-16px;left:22px;width:2px;height:14px}.flow.four{grid-template-columns:minmax(0,1fr)}.flow.four li:nth-child(2)::after{display:block}}
 </style>
-<section class="band paper proj" id="project">
+<section class="band paper proj" id="projects">
+  <div class="wrap">
+    <div class="head">
+      <h2>Snapmap</h2>
+      <span>December 2026, team of five</span>
+    </div>
+    <p class="lead">An Android app for finding photogenic places near you, seeing the photos other people took there, and sharing your own. It was our Software Engineering course project, built with Flutter and Supabase. I was the project manager and a developer on a team of five.</p>
+    <div class="figs">
+      <div class="fig"><strong>40</strong><span>automated tests</span></div>
+      <div class="fig"><strong>5</strong><span>people on the team</span></div>
+      <div class="fig"><strong>10</strong><span>photos per post</span></div>
+    </div>
+    <ol class="flow four" aria-label="How the app is layered">
+      <li><div>Screens<small>one file per screen</small></div></li>
+      <li><div>Controllers<small>screen state</small></div></li>
+      <li><div>Repositories + services<small>interfaces, GPS, camera</small></div></li>
+      <li class="db"><div>Supabase<small>PostgreSQL + PostGIS, Auth, Storage</small></div></li>
+    </ol>
+    <ul class="did">
+      <li><h3>Places near you</h3><p>A Google map and a list of places within 1 to 25 km, filtered by category and sorted by nearest, newest or most photos. PostGIS does the distance search in the database.</p></li>
+      <li><h3>Privacy first</h3><p>Photos are resized and saved without EXIF data, so the exact spot where a photo was taken is never uploaded. Row Level Security rules guard the data in Supabase.</p></li>
+      <li><h3>Tested with fakes</h3><p>Screens talk to interfaces instead of Supabase, so 40 unit and widget tests swap in fakes for the database, the GPS and the camera.</p></li>
+    </ul>
+    <div class="foot">
+      <ul class="chips" aria-label="Snapmap stack">
+        <li>Flutter</li><li>Dart</li><li>Supabase</li><li>PostgreSQL + PostGIS</li><li>Google Maps</li><li>Material Design 3</li>
+      </ul>
+      <a class="btn" href="https://github.com/HamzaAbusaa-hub/snapmap-mobile" target="_blank" rel="noopener">View the code on GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section class="band paper proj" id="hotel-api">
   <div class="wrap">
     <div class="head">
       <h2>Hotel Management Web API</h2>
@@ -175,7 +209,7 @@ a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--pink);text
       <li><h3>Rules in one place</h3><p>Pricing rules live in one injectable service, errors come back in one consistent shape through a global exception handler, and secrets stay out of source control.</p></li>
     </ul>
     <div class="foot">
-      <ul class="chips" aria-label="Project stack">
+      <ul class="chips" aria-label="Hotel API stack">
         <li>C#</li><li>ASP.NET Core 10</li><li>Entity Framework Core</li><li>SQL Server</li><li>JWT</li><li>BCrypt</li><li>Swagger/OpenAPI</li>
       </ul>
       <a class="btn" href="https://github.com/HamzaAbusaa-hub/Hotel-Management-Web-API" target="_blank" rel="noopener">View the code on GitHub</a>
@@ -203,9 +237,7 @@ a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--pink);text
 .tl h3{font-size:22px;margin-bottom:6px}
 .tl p{margin:0 0 10px;color:var(--soft);max-width:66ch}
 .grades{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:12px 0 0;padding:0}
-.grades li{display:flex;gap:8px;align-items:center;border:1.5px solid var(--line);border-radius:8px;padding:4px 6px 4px 12px;font-size:15px;background:var(--paper)}
-.grades b{background:var(--bg);border-radius:6px;padding:0 7px;font-weight:600}
-.grades li.best b{background:var(--pink);color:#06222e}
+.grades li{border:1.5px solid var(--line);border-radius:8px;padding:4px 12px;font-size:15px;background:var(--paper)}
 @media(max-width:600px){.tl > li{grid-template-columns:minmax(0,1fr);gap:6px}}
 </style>
 <section class="band paper" id="education">
@@ -217,7 +249,7 @@ a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--pink);text
         <div>
           <h3>B.Eng. Computer Engineering</h3>
           <p>Jordan University of Science and Technology (JUST), Irbid. GPA 3.47 out of 4.2.</p>
-          <ul class="grades" id="grades" aria-label="Selected courses and grades"></ul>
+          <ul class="grades" id="courses" aria-label="Selected courses"></ul>
         </div>
       </li>
       <li>
@@ -320,24 +352,23 @@ a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--pink);text
 <script>
 {
   const skills = [
-    ["Languages", ["C#", "C++", "SQL", "JavaScript", "TypeScript", "HTML", "CSS"]],
+    ["Languages", ["C#", "C++", "SQL", "Dart", "JavaScript", "TypeScript", "HTML", "CSS"]],
     ["Backend", ["ASP.NET Core Web API", "Entity Framework Core", "LINQ", "REST APIs", "JWT authentication", "Role-based authorization", "Dependency injection"]],
-    ["Frontend", ["Angular", "Responsive web design"]],
-    ["Databases", ["SQL Server", "Relational database design"]],
+    ["Frontend and mobile", ["Angular", "Flutter", "Responsive web design"]],
+    ["Databases", ["SQL Server", "PostgreSQL + PostGIS", "Supabase", "Relational database design"]],
     ["Tools", ["Git", "GitHub", "Visual Studio", "Swagger/OpenAPI"]],
     ["Foundations", ["Data structures", "Algorithms", "Object-oriented design", "Operating systems", "Problem-solving"]]
   ];
-  const grades = [
-    ["Data Structures", "A+"], ["Object-Oriented Programming", "A+"], ["OO Software Analysis and Design", "A"],
-    ["Database Fundamentals", "A"], ["Database Applications", "A"], ["Artificial Intelligence", "A"],
-    ["Computer Architecture", "A"], ["Operating Systems", "A-"], ["Computer Networks", "A-"], ["Discrete Mathematics", "A-"]
+  const courses = [
+    "Data Structures", "Object-Oriented Programming", "OO Software Analysis and Design",
+    "Database Fundamentals", "Database Applications", "Artificial Intelligence",
+    "Computer Architecture", "Operating Systems", "Computer Networks", "Discrete Mathematics"
   ];
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 
   document.getElementById("skill-rows").innerHTML = skills.map(([h, items]) =>
     `<div class="row"><h3>${esc(h)}</h3><ul class="chips">${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul></div>`).join("");
-  document.getElementById("grades").innerHTML = grades.map(([c, g]) =>
-    `<li class="${g === "A+" ? "best" : ""}">${esc(c)} <b>${esc(g)}</b></li>`).join("");
+  document.getElementById("courses").innerHTML = courses.map(c => `<li>${esc(c)}</li>`).join("");
 
   const api = {
     about: {
@@ -350,6 +381,13 @@ a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--pink);text
       availableFrom: "2027-02"
     },
     projects: [{
+      name: "Snapmap",
+      type: "Android app, team of 5",
+      myRole: "Project manager + developer",
+      stack: ["Flutter", "Dart", "Supabase", "PostGIS"],
+      tests: 40,
+      repo: "github.com/HamzaAbusaa-hub/snapmap-mobile"
+    }, {
       name: "Hotel Management Web API",
       stack: ["C#", "ASP.NET Core 10", "EF Core", "SQL Server", "JWT"],
       endpoints: 19,
@@ -358,10 +396,10 @@ a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--pink);text
       repo: "github.com/HamzaAbusaa-hub/Hotel-Management-Web-API"
     }],
     skills: {
-      languages: ["C#", "C++", "SQL", "JavaScript", "TypeScript"],
+      languages: ["C#", "C++", "SQL", "Dart", "JavaScript", "TypeScript"],
       backend: ["ASP.NET Core Web API", "EF Core", "LINQ", "JWT"],
-      frontend: ["Angular"],
-      databases: ["SQL Server"],
+      frontend: ["Angular", "Flutter"],
+      databases: ["SQL Server", "PostgreSQL + PostGIS"],
       tools: ["Git", "GitHub", "Visual Studio", "Swagger/OpenAPI"]
     },
     education: {
