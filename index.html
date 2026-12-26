@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamza Abusaa</title>
+<meta name="claude:search" content="A one-page developer portfolio for a computer engineering student who builds .NET backend services. Visitors pick endpoints in an API-style console to read the profile, then scroll through a featured hotel management Web API project, skills, education, activities and contact links. Ice-blue and deep ink design with a hot pink accent; a personal homepage or resume website.">
+<meta name="description" content="Hamza Abusaa, final-year Computer Engineering student at JUST. Backend services with C#, ASP.NET Core, Entity Framework Core and SQL Server, plus full-stack training in ASP.NET Core and Angular.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--paper:light-dark(#ffffff,#0a2d3c);--ink:light-dark(#06222e,#dff1f7);--soft:light-dark(#45606c,#a3c6d2);--line:light-dark(#b9dce8,#1a4a5e);--panel:light-dark(#06222e,#0f3a4c);--pink:#ff2e7e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:500;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:24px}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--pink);text-decoration-thickness:2px}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.paper{background:var(--paper)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border-radius:999px;font:600 16px/1 Inter,sans-serif;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer}
+.btn.hot{background:var(--pink);border-color:var(--pink);color:#06222e}
+.btn:hover{transform:translateY(-1px)}.btn{transition:transform .15s}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{border:1.5px solid var(--line);border-radius:8px;padding:4px 12px;font-size:15px;background:var(--bg)}
+.paper .chips li{background:var(--paper)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+.top .name{font:700 19px "Space Grotesk",sans-serif;text-decoration:none;margin-right:auto}
+.top nav{display:flex;gap:4px;overflow-x:auto}
+.top nav a{text-decoration:none;padding:10px 10px;border-radius:8px;white-space:nowrap;font-weight:500}
+.top nav a:hover{background:var(--paper)}
+.top .btn{min-height:40px;padding:8px 16px;font-size:15px}
+@media(max-width:860px){.top nav{display:none}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="#home">Hamza Abusaa</a>
+    <nav aria-label="Sections">
+      <a href="#project">Project</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#activities">Activities</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn hot" href="Hamza_Abusaa_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+  </div>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(44px,6.4vw,76px);font-weight:700;letter-spacing:-.02em}
+.hero .role{font:500 clamp(19px,2vw,23px)/1.35 "Space Grotesk",sans-serif;margin:18px 0 14px;max-width:34ch}
+.hero p{max-width:60ch;color:var(--soft);margin:0 0 12px}
+.hero .avail{color:var(--ink);font-weight:500;display:flex;gap:10px;align-items:baseline}
+.hero .avail::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--pink);transform:translateY(-1px)}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.api{background:var(--panel);color:#dff1f7;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(6,34,46,.55)}
+.api .bar{display:flex;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid #1e4f63;font:500 15px "JetBrains Mono",ui-monospace,monospace}
+.api .bar span{color:#9fc8d6}
+.api .body{display:grid;grid-template-columns:auto minmax(0,1fr);min-height:400px}
+.eps{display:flex;flex-direction:column;gap:4px;padding:12px;border-right:1px solid #1e4f63}
+.ep{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 12px 8px 10px;border-radius:10px;border:0;background:none;color:#dff1f7;font:500 14px "JetBrains Mono",ui-monospace,monospace;text-align:left;white-space:nowrap;cursor:pointer}
+.ep b{flex:none;font-size:12px;background:#9fd8ea;color:#06222e;border-radius:6px;padding:2px 6px}
+.ep:hover{background:#0f3a4c}
+.ep[aria-pressed=true]{background:#dff1f7;color:#06222e}
+.ep[aria-pressed=true] b{background:var(--pink)}
+.resp{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px}
+.status{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font:500 14px "JetBrains Mono",ui-monospace,monospace}
+.status .ok{background:var(--pink);color:#06222e;border-radius:6px;padding:2px 8px}
+.status .ct{color:#9fc8d6}
+.resp pre{margin:0;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 "JetBrains Mono",ui-monospace,monospace;max-height:360px;scrollbar-color:#2c6075 transparent}
+.k{color:#9fd8ea}.s{color:#ffb2cf}.n{color:#ffffff;font-weight:500}.p{color:#6f97a6}
+.hint{font-size:14px;color:var(--soft);margin-top:12px}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.api .body{grid-template-columns:minmax(0,1fr)}.eps{flex-direction:row;flex-wrap:wrap;border-right:0;border-bottom:1px solid #1e4f63}.ep{flex:none}}
+</style>
+<section class="band" id="home">
+  <div class="wrap hero">
+    <div>
+      <h1>Hamza Abusaa</h1>
+      <p class="role">Computer Engineering student who builds backend services in C# and ASP.NET Core.</p>
+      <p>I'm in my final year at Jordan University of Science and Technology (JUST). I build REST APIs with ASP.NET Core, Entity Framework Core and SQL Server, and I finished a 100-hour full-stack program in ASP.NET Core and Angular.</p>
+      <p class="avail">Looking for a software engineering internship for my university field training: 12+ weeks from February 2027. Based in Amman, open to on-site, hybrid or remote.</p>
+      <div class="acts">
+        <a class="btn hot" href="#project">See my main project</a>
+        <a class="btn" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <div>
+      <div class="api" role="region" aria-label="My profile as an API">
+        <div class="bar">hamza-profile <span>v1</span></div>
+        <div class="body">
+          <div class="eps" role="group" aria-label="Endpoints">
+            <button class="ep" type="button" id="ep-about" data-ep="about" aria-pressed="true"><b>GET</b>/about</button>
+            <button class="ep" type="button" id="ep-projects" data-ep="projects" aria-pressed="false"><b>GET</b>/projects</button>
+            <button class="ep" type="button" id="ep-skills" data-ep="skills" aria-pressed="false"><b>GET</b>/skills</button>
+            <button class="ep" type="button" id="ep-education" data-ep="education" aria-pressed="false"><b>GET</b>/education</button>
+            <button class="ep" type="button" id="ep-contact" data-ep="contact" aria-pressed="false"><b>GET</b>/contact</button>
+          </div>
+          <div class="resp">
+            <div class="status"><span class="ok">200 OK</span><span class="ct">application/json</span></div>
+<pre id="out" aria-live="polite"><span class="p">{</span>
+  <span class="k">"name"</span><span class="p">:</span> <span class="s">"Hamza Abusaa"</span><span class="p">,</span>
+  <span class="k">"role"</span><span class="p">:</span> <span class="s">"Computer Engineering student"</span><span class="p">,</span>
+  <span class="k">"university"</span><span class="p">:</span> <span class="s">"JUST, Irbid"</span><span class="p">,</span>
+  <span class="k">"focus"</span><span class="p">:</span> <span class="p">[</span><span class="s">".NET backend"</span><span class="p">,</span> <span class="s">"ASP.NET Core + Angular"</span><span class="p">],</span>
+  <span class="k">"basedIn"</span><span class="p">:</span> <span class="s">"Amman, Jordan"</span><span class="p">,</span>
+  <span class="k">"lookingFor"</span><span class="p">:</span> <span class="s">"Software engineering internship"</span><span class="p">,</span>
+  <span class="k">"availableFrom"</span><span class="p">:</span> <span class="s">"2027-02"</span>
+<span class="p">}</span></pre>
+          </div>
+        </div>
+      </div>
+      <p class="hint">My profile as an API. Pick an endpoint to see its response.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.proj .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
+.proj .head h2{margin:0}
+.proj .lead{font-size:18px;max-width:62ch;margin:0 0 28px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:32px}
+.fig{border-top:3px solid var(--ink);padding-top:12px}
+.fig strong{display:block;font:700 clamp(40px,5vw,60px)/1 "Space Grotesk",sans-serif}
+.fig span{color:var(--soft)}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px 28px;margin:0 0 32px;padding:0;list-style:none}
+.flow li{position:relative;display:flex}
+.flow li div{flex:1;background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font-weight:500;line-height:1.3}
+.flow li div small{display:block;font-weight:400;color:var(--soft);font-size:13px;margin-top:2px}
+.flow li:not(:last-child)::after{content:"";position:absolute;top:50%;right:-24px;width:20px;height:2px;background:var(--pink)}
+.flow li.db div{background:var(--panel);color:#dff1f7;border-color:var(--panel)}
+.flow li.db div small{color:#9fc8d6}
+.did{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:0 0 28px;padding:0;list-style:none}
+.did h3{font-size:20px;margin-bottom:8px}
+.did p{margin:0;color:var(--soft)}
+.proj .foot{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+@media(max-width:1000px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}.flow li:nth-child(3)::after{display:none}}
+@media(max-width:760px){.did{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.flow{grid-template-columns:minmax(0,1fr);gap:18px;justify-items:start}.flow li:not(:last-child)::after,.flow li:nth-child(3)::after{display:block;top:auto;right:auto;bottom:-16px;left:22px;width:2px;height:14px}}
+</style>
+<section class="band paper proj" id="project">
+  <div class="wrap">
+    <div class="head">
+      <h2>Hotel Management Web API</h2>
+      <span>June 2026</span>
+    </div>
+    <p class="lead">An API for running a small hotel: guests, rooms, reservations, services and payments. It started as a console assignment for a university course (CPE 311), and I rebuilt it as a secure REST API with ASP.NET Core, Entity Framework Core and SQL Server.</p>
+    <div class="figs">
+      <div class="fig"><strong>19</strong><span>API endpoints</span></div>
+      <div class="fig"><strong>5</strong><span>database tables</span></div>
+      <div class="fig"><strong>2</strong><span>roles: manager and guest</span></div>
+    </div>
+    <ol class="flow" aria-label="How a request moves through the API">
+      <li><div>HTTP request<small>client or Swagger</small></div></li>
+      <li><div>JWT + roles<small>who is calling</small></div></li>
+      <li><div>Controllers<small>19 endpoints</small></div></li>
+      <li><div>Pricing service<small>one place for the rules</small></div></li>
+      <li><div>EF Core<small>code-first migrations</small></div></li>
+      <li class="db"><div>SQL Server<small>5 tables, seed data</small></div></li>
+    </ol>
+    <ul class="did">
+      <li><h3>Files became a database</h3><p>The console app kept its data in files. I designed a five-table relational schema and built it with EF Core code-first migrations and seed data.</p></li>
+      <li><h3>Console login became JWT</h3><p>Managers and guests sign in with JWT bearer tokens, passwords are hashed with BCrypt, and a guest can reach only their own records.</p></li>
+      <li><h3>Rules in one place</h3><p>Pricing rules live in one injectable service, errors come back in one consistent shape through a global exception handler, and secrets stay out of source control.</p></li>
+    </ul>
+    <div class="foot">
+      <ul class="chips" aria-label="Project stack">
+        <li>C#</li><li>ASP.NET Core 10</li><li>Entity Framework Core</li><li>SQL Server</li><li>JWT</li><li>BCrypt</li><li>Swagger/OpenAPI</li>
+      </ul>
+      <a class="btn" href="https://github.com/HamzaAbusaa-hub/Hotel-Management-Web-API" target="_blank" rel="noopener">View the code on GitHub</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.skills{display:grid;gap:0;border-top:1.5px solid var(--line)}
+.skills .row{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1.5px solid var(--line);align-items:start}
+.skills h3{font-size:19px;padding-top:4px}
+@media(max-width:600px){.skills .row{grid-template-columns:minmax(0,1fr);gap:10px}}
+</style>
+<section class="band" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills" id="skill-rows"></div>
+  </div>
+</section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.tl > li{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:20px;padding:22px 0;border-top:1.5px solid var(--line)}
+.tl .when{font-weight:600}
+.tl h3{font-size:22px;margin-bottom:6px}
+.tl p{margin:0 0 10px;color:var(--soft);max-width:66ch}
+.grades{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:12px 0 0;padding:0}
+.grades li{display:flex;gap:8px;align-items:center;border:1.5px solid var(--line);border-radius:8px;padding:4px 6px 4px 12px;font-size:15px;background:var(--paper)}
+.grades b{background:var(--bg);border-radius:6px;padding:0 7px;font-weight:600}
+.grades li.best b{background:var(--pink);color:#06222e}
+@media(max-width:600px){.tl > li{grid-template-columns:minmax(0,1fr);gap:6px}}
+</style>
+<section class="band paper" id="education">
+  <div class="wrap">
+    <h2>Education and training</h2>
+    <ol class="tl">
+      <li>
+        <div class="when">Oct 2022 – Jul 2027<br><span style="font-weight:400;color:var(--soft)">expected</span></div>
+        <div>
+          <h3>B.Eng. Computer Engineering</h3>
+          <p>Jordan University of Science and Technology (JUST), Irbid. GPA 3.47 out of 4.2.</p>
+          <ul class="grades" id="grades" aria-label="Selected courses and grades"></ul>
+        </div>
+      </li>
+      <li>
+        <div class="when">Aug 2025 – Jan 2026</div>
+        <div>
+          <h3>Programming Advices</h3>
+          <p>Five courses: programming foundations, introduction to programming with C++, and algorithms and problem-solving, levels 1 and 2.</p>
+        </div>
+      </li>
+      <li>
+        <div class="when">Feb – Jun 2026</div>
+        <div>
+          <h3>Full Stack Web Development (ASP.NET Core and Angular)</h3>
+          <p>100-hour program at the Consultation and Training Center, Princess Sumaya University for Technology (PSUT).</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.acts-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.acts-list li{background:var(--paper);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:6px}
+.acts-list .when{color:var(--soft);font-size:15px}
+.acts-list h3{font-size:21px}
+.acts-list p{margin:4px 0 0;color:var(--soft)}
+.acts-list li.win{background:var(--panel);color:#dff1f7;grid-row:span 2}
+.acts-list li.win .when,.acts-list li.win p{color:#a9cfdc}
+.acts-list li.win .place{font:700 clamp(54px,7vw,84px)/1 "Space Grotesk",sans-serif;color:var(--pink)}
+@media(max-width:760px){.acts-list{grid-template-columns:minmax(0,1fr)}.acts-list li.win{grid-row:auto}}
+</style>
+<section class="band" id="activities">
+  <div class="wrap">
+    <h2>Activities and leadership</h2>
+    <ul class="acts-list">
+      <li class="win">
+        <span class="place">3rd</span>
+        <h3>TCRT24 Line Follower Robot Competition</h3>
+        <span class="when">Aug 2024, JUST, team BATBOT</span>
+        <p>Placed third with our line-follower robot. I also co-led a 16-hour Introduction to Arduino workshop for IEEE RAS JUST, and I was on the technical team that helped train 250+ students for a line-follower competition.</p>
+      </li>
+      <li>
+        <h3>Treasurer, IEEE JUST Student Branch</h3>
+        <span class="when">Sep 2024 – Sep 2025</span>
+      </li>
+      <li>
+        <h3>Activities Manager, Computing Technology Club (CTC), JUST</h3>
+        <span class="when">Nov 2023 – Jul 2024</span>
+        <p>Ran the activities department (organization, sponsorship and logistics teams) and coordinated volunteers for CTC CUP and CTC TALK.</p>
+      </li>
+      <li>
+        <h3>Team Leader, Ushers Team, TEDxAmman 2025</h3>
+        <span class="when">Oct 2025</span>
+      </li>
+      <li>
+        <h3>Board member, Azr3_Bsmh charitable initiative</h3>
+        <span class="when">Oct 2019 – Aug 2024</span>
+        <p>Treasury and volunteer field leadership.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.contact{background:light-dark(#06222e,#0a2d3c);color:#dff1f7}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.contact p{color:#a9cfdc;max-width:52ch}
+.contact .btn{border-color:#dff1f7;color:#dff1f7}
+.contact .btn.hot{color:#06222e;border-color:var(--pink)}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:20px 0 26px}
+.mail a{font:500 clamp(20px,2.6vw,28px) "Space Grotesk",sans-serif;color:#dff1f7;overflow-wrap:anywhere}
+.links{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid #1e4f63}
+.links li{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid #1e4f63}
+.links span{color:#a9cfdc}
+.links a{color:#dff1f7;overflow-wrap:anywhere}
+.contact footer{grid-column:1/-1;color:#7fa7b6;font-size:14px;padding-top:8px}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Contact</h2>
+      <p>Email is the fastest way to reach me. I'm happy to talk about internships, the Hotel API, or anything on this page.</p>
+      <div class="mail">
+        <a href="mailto:hamza.m.abusaa@gmail.com">hamza.m.abusaa@gmail.com</a>
+        <button class="btn" type="button" id="copy-mail">Copy email</button>
+      </div>
+      <a class="btn hot" href="Hamza_Abusaa_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+    </div>
+    <ul class="links">
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/hamza-abusaa-416b55262" target="_blank" rel="noopener">linkedin.com/in/hamza-abusaa-416b55262</a></li>
+      <li><span>GitHub</span><a href="https://github.com/HamzaAbusaa-hub" target="_blank" rel="noopener">github.com/HamzaAbusaa-hub</a></li>
+      <li><span>Location</span>Amman, Jordan</li>
+      <li><span>Languages</span>Arabic (native), English (intermediate; good technical reading and writing)</li>
+    </ul>
+    <footer>© 2026 Hamza Abusaa</footer>
+  </div>
+</section>
+
+<script>
+{
+  const skills = [
+    ["Languages", ["C#", "C++", "SQL", "JavaScript", "TypeScript", "HTML", "CSS"]],
+    ["Backend", ["ASP.NET Core Web API", "Entity Framework Core", "LINQ", "REST APIs", "JWT authentication", "Role-based authorization", "Dependency injection"]],
+    ["Frontend", ["Angular", "Responsive web design"]],
+    ["Databases", ["SQL Server", "Relational database design"]],
+    ["Tools", ["Git", "GitHub", "Visual Studio", "Swagger/OpenAPI"]],
+    ["Foundations", ["Data structures", "Algorithms", "Object-oriented design", "Operating systems", "Problem-solving"]]
+  ];
+  const grades = [
+    ["Data Structures", "A+"], ["Object-Oriented Programming", "A+"], ["OO Software Analysis and Design", "A"],
+    ["Database Fundamentals", "A"], ["Database Applications", "A"], ["Artificial Intelligence", "A"],
+    ["Computer Architecture", "A"], ["Operating Systems", "A-"], ["Computer Networks", "A-"], ["Discrete Mathematics", "A-"]
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+
+  document.getElementById("skill-rows").innerHTML = skills.map(([h, items]) =>
+    `<div class="row"><h3>${esc(h)}</h3><ul class="chips">${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul></div>`).join("");
+  document.getElementById("grades").innerHTML = grades.map(([c, g]) =>
+    `<li class="${g === "A+" ? "best" : ""}">${esc(c)} <b>${esc(g)}</b></li>`).join("");
+
+  const api = {
+    about: {
+      name: "Hamza Abusaa",
+      role: "Computer Engineering student",
+      university: "JUST, Irbid",
+      focus: [".NET backend", "ASP.NET Core + Angular"],
+      basedIn: "Amman, Jordan",
+      lookingFor: "Software engineering internship",
+      availableFrom: "2027-02"
+    },
+    projects: [{
+      name: "Hotel Management Web API",
+      stack: ["C#", "ASP.NET Core 10", "EF Core", "SQL Server", "JWT"],
+      endpoints: 19,
+      tables: 5,
+      roles: ["manager", "guest"],
+      repo: "github.com/HamzaAbusaa-hub/Hotel-Management-Web-API"
+    }],
+    skills: {
+      languages: ["C#", "C++", "SQL", "JavaScript", "TypeScript"],
+      backend: ["ASP.NET Core Web API", "EF Core", "LINQ", "JWT"],
+      frontend: ["Angular"],
+      databases: ["SQL Server"],
+      tools: ["Git", "GitHub", "Visual Studio", "Swagger/OpenAPI"]
+    },
+    education: {
+      degree: "B.Eng. Computer Engineering",
+      school: "Jordan University of Science and Technology",
+      expectedGraduation: "2027-07",
+      gpa: "3.47 / 4.2",
+      training: ["Full Stack Web Development, PSUT, 100 hours"]
+    },
+    contact: {
+      email: "hamza.m.abusaa@gmail.com",
+      linkedin: "linkedin.com/in/hamza-abusaa-416b55262",
+      github: "github.com/HamzaAbusaa-hub"
+    }
+  };
+
+  const span = (c, t) => `<span class="${c}">${esc(t)}</span>`;
+  const render = (v, d) => {
+    const pad = "  ".repeat(d), pad2 = "  ".repeat(d + 1);
+    if (Array.isArray(v)) {
+      const flat = v.every(x => typeof x !== "object");
+      if (flat) return span("p", "[") + v.map(x => render(x, d)).join(span("p", ",") + " ") + span("p", "]");
+      return span("p", "[") + "\n" + v.map(x => pad2 + render(x, d + 1)).join(span("p", ",") + "\n") + "\n" + pad + span("p", "]");
+    }
+    if (v && typeof v === "object") {
+      const rows = Object.entries(v).map(([k, x]) => pad2 + span("k", `"${k}"`) + span("p", ":") + " " + render(x, d + 1));
+      return span("p", "{") + "\n" + rows.join(span("p", ",") + "\n") + "\n" + pad + span("p", "}");
+    }
+    return typeof v === "number" ? span("n", v) : span("s", `"${v}"`);
+  };
+
+  const out = document.getElementById("out");
+  const buttons = [...document.querySelectorAll(".ep")];
+  buttons.forEach(b => b.addEventListener("click", () => {
+    buttons.forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
+    out.innerHTML = render(api[b.dataset.ep], 0);
+    out.scrollTop = 0;
+  }));
+  document.querySelector(".eps").addEventListener("keydown", e => {
+    if (!["ArrowDown", "ArrowUp", "ArrowLeft", "ArrowRight"].includes(e.key)) return;
+    const i = buttons.indexOf(document.activeElement);
+    if (i < 0) return;
+    e.preventDefault();
+    const next = buttons[(i + (e.key === "ArrowDown" || e.key === "ArrowRight" ? 1 : buttons.length - 1)) % buttons.length];
+    next.focus(); next.click();
+  });
+
+  const copyBtn = document.getElementById("copy-mail");
+  copyBtn.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText("hamza.m.abusaa@gmail.com");
+      copyBtn.textContent = "Email copied";
+    } catch (e) {
+      copyBtn.textContent = "Copy failed; select the address";
+    }
+    setTimeout(() => { copyBtn.textContent = "Copy email"; }, 2500);
+  });
+}
+</script>
+</body>
+</html>
